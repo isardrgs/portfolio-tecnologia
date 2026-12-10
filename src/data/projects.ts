@@ -1,6 +1,7 @@
 import { Language } from "./translations";
 
 export type ProjectPreviewKind =
+  | "portfolio-nextjs"
   | "estudix"
   | "f1"
   | "poketcg"
@@ -22,6 +23,46 @@ export interface PinnedProject {
 }
 
 export const pinnedProjects: PinnedProject[] = [
+  {
+    id: "portfolio-nextjs",
+    repoName: "portfolio",
+    githubUrl: "https://github.com/isardrgs/portfolio",
+    primaryLanguage: "TypeScript",
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Motion"],
+    accentColor: "#4B1535",
+    title: {
+      pt: "Este Portfólio",
+      en: "This Portfolio",
+      es: "Este Portafolio",
+    },
+    shortDescription: {
+      pt: "Landing page multilíngue (PT/EN/ES) com modo claro/noturno, identidade autoral e previews interativos.",
+      en: "Multilingual landing page (PT/EN/ES) with light/dark mode, custom identity, and interactive previews.",
+      es: "Landing page multilingüe (PT/EN/ES) con modo claro/oscuro, identidad propia y vistas previas interactivas.",
+    },
+    fullDescription: {
+      pt: "Este próprio portfólio desenvolvido em Next.js (App Router), React, TypeScript, Tailwind CSS e Motion — com suporte completo a 3 idiomas, tema claro e noturno e foco em usabilidade.",
+      en: "This very portfolio built with Next.js (App Router), React, TypeScript, Tailwind CSS, and Motion — featuring 3 languages, light/dark mode, and usability-focused design.",
+      es: "Este mismo portafolio desarrollado con Next.js (App Router), React, TypeScript, Tailwind CSS y Motion — con soporte para 3 idiomas, modo claro/oscuro y foco en usabilidad.",
+    },
+    highlights: {
+      pt: [
+        "Construído com Next.js 16, React 19, TypeScript e Tailwind CSS",
+        "Internacionalização em Português, Inglês e Espanhol",
+        "Tema claro/noturno com paleta autoral e animações em Motion",
+      ],
+      en: [
+        "Built with Next.js 16, React 19, TypeScript, and Tailwind CSS",
+        "Internationalization in Portuguese, English, and Spanish",
+        "Light/dark theme with custom brand palette and Motion animations",
+      ],
+      es: [
+        "Construido con Next.js 16, React 19, TypeScript y Tailwind CSS",
+        "Internacionalización en Portugués, Inglés y Español",
+        "Tema claro/oscuro con paleta propia y animaciones en Motion",
+      ],
+    },
+  },
   {
     id: "estudix",
     repoName: "estudix-app",

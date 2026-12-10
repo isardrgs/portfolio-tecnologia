@@ -156,7 +156,7 @@ export const translations: Record<Language, TranslationContent> = {
       eyebrow: "Fixados do GitHub · @isardrgs",
       title: "Projetos em Destaque",
       subtitle:
-        "Meus 6 repositórios fixados no GitHub. Clique no preview para ampliar os detalhes ou abra o repositório diretamente.",
+        "Meus projetos em destaque no GitHub (incluindo este portfólio). Clique no preview para ampliar os detalhes ou abra o repositório diretamente.",
       filterAll: "Todos",
       previewBtn: "Ver Preview",
       codeBtn: "Código no GitHub",
@@ -186,7 +186,7 @@ export const translations: Record<Language, TranslationContent> = {
       sendEmail: "Enviar e-mail",
     },
     footer: {
-      madeBy: "Desenvolvido com Next.js e React por Isabelle",
+      madeBy: "Desenvolvido com Next.js, React, TypeScript e Tailwind CSS por Isabelle",
       backToTop: "Voltar ao topo",
       rights: "Todos os direitos reservados.",
     },
@@ -265,7 +265,7 @@ export const translations: Record<Language, TranslationContent> = {
       eyebrow: "Pinned on GitHub · @isardrgs",
       title: "Featured Projects",
       subtitle:
-        "My 6 pinned GitHub repositories. Click any preview to view details or open the repository directly.",
+        "My featured GitHub repositories (including this portfolio). Click any preview to view details or open the repository directly.",
       filterAll: "All",
       previewBtn: "View Preview",
       codeBtn: "GitHub Code",
@@ -295,7 +295,7 @@ export const translations: Record<Language, TranslationContent> = {
       sendEmail: "Send email",
     },
     footer: {
-      madeBy: "Built with Next.js and React by Isabelle",
+      madeBy: "Built with Next.js, React, TypeScript & Tailwind CSS by Isabelle",
       backToTop: "Back to top",
       rights: "All rights reserved.",
     },
@@ -374,7 +374,7 @@ export const translations: Record<Language, TranslationContent> = {
       eyebrow: "Fijados de GitHub · @isardrgs",
       title: "Proyectos Destacados",
       subtitle:
-        "Mis 6 repositorios fijados en GitHub. Haz clic en cualquier vista previa para ver más detalles o abrir el repositorio.",
+        "Mis proyectos destacados en GitHub (incluyendo este portafolio). Haz clic en cualquier vista previa para ver más detalles o abrir el repositorio.",
       filterAll: "Todos",
       previewBtn: "Ver Preview",
       codeBtn: "Código en GitHub",
@@ -404,7 +404,7 @@ export const translations: Record<Language, TranslationContent> = {
       sendEmail: "Enviar correo",
     },
     footer: {
-      madeBy: "Desarrollado con Next.js y React por Isabelle",
+      madeBy: "Desarrollado con Next.js, React, TypeScript y Tailwind CSS por Isabelle",
       backToTop: "Volver arriba",
       rights: "Todos los derechos reservados.",
     },

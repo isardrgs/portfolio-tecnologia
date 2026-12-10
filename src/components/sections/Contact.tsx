@@ -177,17 +177,22 @@ export function Contact() {
       {/* Footer */}
       <footer className="border-t border-border-subtle py-8 px-4 bg-surface/60">
         <div className="mx-auto max-w-6xl flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-2.5">
+          <a
+            href="https://github.com/isardrgs/portfolio"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2.5 group"
+          >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={logoSrc}
               alt="Logo Isabelle"
               className="w-6 h-6 object-contain"
             />
-            <span className="text-xs sm:text-sm text-ink-muted">
+            <span className="text-xs sm:text-sm text-ink-muted group-hover:text-vinho dark:group-hover:text-rosa underline-offset-4 group-hover:underline transition-colors">
               {t.footer.madeBy}
             </span>
-          </div>
+          </a>
 
           <div className="flex items-center gap-4">
             <span className="text-xs font-mono text-ink-muted">

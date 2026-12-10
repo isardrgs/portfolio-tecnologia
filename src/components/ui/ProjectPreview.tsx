@@ -26,6 +26,44 @@ export function ProjectPreview({ kind, expanded = false }: ProjectPreviewProps) 
   const heightClass = expanded ? "h-72 sm:h-80" : "h-44";
 
   switch (kind) {
+    case "portfolio-nextjs":
+      return (
+        <div
+          className={`relative w-full ${heightClass} rounded-2xl overflow-hidden bg-gradient-to-br from-[#4B1535] via-[#2A0B1E] to-[#120910] p-4 flex flex-col justify-between text-white border border-white/10`}
+        >
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-1.5">
+              <span className="w-2.5 h-2.5 rounded-full bg-[#F3C8DC]" />
+              <span className="w-2.5 h-2.5 rounded-full bg-[#C8E64A]" />
+              <span className="w-2.5 h-2.5 rounded-full bg-[#FFAE42]" />
+            </div>
+            <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-white/10 text-[#F3C8DC]">
+              PT · EN · ES
+            </span>
+          </div>
+
+          <div className="my-2 text-center">
+            <span className="inline-block px-3 py-0.5 rounded-full bg-[#F3C8DC] text-[#4B1535] font-display font-bold text-xs mb-1.5">
+              Isabelle
+            </span>
+            <p className="font-display font-bold text-sm sm:text-base leading-tight">
+              Next.js + React + TypeScript
+            </p>
+          </div>
+
+          <div className="flex items-center justify-center gap-1.5 flex-wrap">
+            {["Tailwind CSS", "Motion", "Dark/Light"].map((pill) => (
+              <span
+                key={pill}
+                className="text-[9px] font-mono px-2 py-0.5 rounded-full bg-[#C8E64A] text-[#230D1A] font-bold"
+              >
+                {pill}
+              </span>
+            ))}
+          </div>
+        </div>
+      );
+
     case "estudix":
       return (
         <div
