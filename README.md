@@ -59,9 +59,3 @@ O visual foi pensado para equilibrar **clareza profissional** com **identidade a
 | **Publicação** | Exportação estática com deploy automatizado via GitHub Actions no GitHub Pages |
 
 ---
-
-## Contato
-
-- **E-mail:** [isabellerdrgs.t@gmail.com](mailto:isabellerdrgs.t@gmail.com)
-- **GitHub:** [@isardrgs](https://github.com/isardrgs)
-- **LinkedIn:** [linkedin.com/in/isardrgs](https://www.linkedin.com/in/isardrgs)
