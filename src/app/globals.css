@@ -1,26 +1,109 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-page: #fff9fb;
+  --bg-surface: #ffffff;
+  --bg-surface-soft: #fdf0f6;
+  --border-subtle: #eed8e3;
+  --text-primary: #230d1a;
+  --text-secondary: #664859;
+  --brand-primary: #4b1535;
+  --brand-secondary: #f3c8dc;
+  --accent-lime: #c8e64a;
+  --accent-amber: #ffae42;
+  --accent-violet: #7c5cfc;
+}
+
+.dark {
+  --bg-page: #120910;
+  --bg-surface: #1e101a;
+  --bg-surface-soft: #291523;
+  --border-subtle: #3b1e30;
+  --text-primary: #faf2f6;
+  --text-secondary: #c7a9b9;
+  --brand-primary: #f3c8dc;
+  --brand-secondary: #4b1535;
+  --accent-lime: #d4f259;
+  --accent-amber: #ffb85c;
+  --accent-violet: #9d85ff;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-page: var(--bg-page);
+  --color-surface: var(--bg-surface);
+  --color-surface-soft: var(--bg-surface-soft);
+  --color-border-subtle: var(--border-subtle);
+  --color-ink: var(--text-primary);
+  --color-ink-muted: var(--text-secondary);
+  --color-vinho: #4b1535;
+  --color-rosa: #f3c8dc;
+  --color-lima: var(--accent-lime);
+  --color-amber-pop: var(--accent-amber);
+  --color-violet-pop: var(--accent-violet);
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-display: var(--font-space), system-ui, sans-serif;
+  --font-pixel: var(--font-silkscreen), monospace;
+  --font-mono: var(--font-jetbrains), monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Pixel-style stepped border utility (inspired by Ref 3 Tamagotchi) */
+.pixel-btn {
+  box-shadow:
+    0 4px 0 0 #230d1a,
+    inset 0 2px 0 0 rgba(255, 255, 255, 0.25);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.dark .pixel-btn {
+  box-shadow:
+    0 4px 0 0 #090408,
+    inset 0 2px 0 0 rgba(255, 255, 255, 0.2);
+}
+
+.pixel-btn:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 6px 0 0 #230d1a,
+    inset 0 2px 0 0 rgba(255, 255, 255, 0.3);
+}
+
+.dark .pixel-btn:hover {
+  box-shadow:
+    0 6px 0 0 #090408,
+    inset 0 2px 0 0 rgba(255, 255, 255, 0.25);
+}
+
+.pixel-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 0 #230d1a;
+}
+
+/* Subtle dot pattern */
+.bg-dot-grid {
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--brand-primary) 16%, transparent) 1.25px,
+    transparent 1.25px
+  );
+  background-size: 26px 26px;
+}
+
+/* Focus ring for accessibility (Heuristic #5) */
+*:focus-visible {
+  outline: 2.5px solid var(--accent-violet);
+  outline-offset: 3px;
+  border-radius: 6px;
 }
