@@ -22,10 +22,11 @@ export function Hero() {
     setTimeout(() => setPetBouncing(false), 360);
   };
 
+  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
   const logoSrc =
     mounted && theme === "dark"
-      ? "/logos/logo-rosa.svg"
-      : "/logos/logo-vinho.svg";
+      ? `${basePath}/logos/logo-rosa.svg`
+      : `${basePath}/logos/logo-vinho.svg`;
 
   return (
     <section

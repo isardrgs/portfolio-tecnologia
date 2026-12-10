@@ -50,10 +50,11 @@ export function Contact() {
     }
   };
 
+  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
   const logoSrc =
     mounted && theme === "dark"
-      ? "/logos/logo-rosa.svg"
-      : "/logos/logo-vinho.svg";
+      ? `${basePath}/logos/logo-rosa.svg`
+      : `${basePath}/logos/logo-vinho.svg`;
 
   return (
     <>
@@ -178,7 +179,7 @@ export function Contact() {
       <footer className="border-t border-border-subtle py-8 px-4 bg-surface/60">
         <div className="mx-auto max-w-6xl flex flex-col sm:flex-row items-center justify-between gap-4">
           <a
-            href="https://github.com/isardrgs/portfolio"
+            href="https://github.com/isardrgs/portfolio-tecnologia"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2.5 group"

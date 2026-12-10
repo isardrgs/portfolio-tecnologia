@@ -25,8 +25,8 @@ export interface PinnedProject {
 export const pinnedProjects: PinnedProject[] = [
   {
     id: "portfolio-nextjs",
-    repoName: "portfolio",
-    githubUrl: "https://github.com/isardrgs/portfolio",
+    repoName: "portfolio-tecnologia",
+    githubUrl: "https://github.com/isardrgs/portfolio-tecnologia",
     primaryLanguage: "TypeScript",
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Motion"],
     accentColor: "#4B1535",

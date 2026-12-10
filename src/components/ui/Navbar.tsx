@@ -47,10 +47,11 @@ export function Navbar() {
     { code: "es", label: "ES" },
   ];
 
+  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
   const logoSrc =
     mounted && theme === "dark"
-      ? "/logos/logo-rosa.svg"
-      : "/logos/logo-vinho.svg";
+      ? `${basePath}/logos/logo-rosa.svg`
+      : `${basePath}/logos/logo-vinho.svg`;
 
   return (
     <header className="sticky top-0 z-50 w-full px-4 pt-4 pb-2">

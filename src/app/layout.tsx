@@ -32,6 +32,8 @@ const jetbrains = JetBrains_Mono({
   weight: ["400", "500", "600"],
 });
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 export const metadata: Metadata = {
   title: "Isabelle (@isardrgs) · Portfolio",
   description:
@@ -39,18 +41,18 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: "/logos/logo-vinho.svg",
+        url: `${basePath}/logos/logo-vinho.svg`,
         type: "image/svg+xml",
         media: "(prefers-color-scheme: light)",
       },
       {
-        url: "/logos/logo-rosa.svg",
+        url: `${basePath}/logos/logo-rosa.svg`,
         type: "image/svg+xml",
         media: "(prefers-color-scheme: dark)",
       },
     ],
-    shortcut: "/logos/logo-vinho.svg",
-    apple: "/logos/logo-vinho.svg",
+    shortcut: `${basePath}/logos/logo-vinho.svg`,
+    apple: `${basePath}/logos/logo-vinho.svg`,
   },
 };
 
