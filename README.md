@@ -35,6 +35,11 @@ Este é o repositório do meu portfólio de tecnologia — uma landing page cria
 
 **Acesse online:** [isardrgs.github.io/portfolio-tecnologia](https://isardrgs.github.io/portfolio-tecnologia/)
 
+<p align="center">
+  <img src="./.github/preview-light.png" alt="Portfólio Isabelle — Modo Claro" width="49%" />
+  <img src="./.github/preview-dark.png" alt="Portfólio Isabelle — Modo Noturno" width="49%" />
+</p>
+
 ---
 
 ## Design & Experiência
